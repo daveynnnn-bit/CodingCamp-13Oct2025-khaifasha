@@ -1,0 +1,157 @@
+/* --- GLOBAL STYLES & FONT APPLICATION --- */
+
+body {
+    font-family: 'Lora', serif; /* Terapkan Lora sebagai font utama */
+    background-color: #e9ebee; /* Warna latar belakang */
+    color: #333;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    background: #E5C9D7; /* Warna pink/ungu muda */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 550px;
+}
+
+h1 {
+    font-family: 'Lobster', cursive; /* Font dekoratif untuk H1 */
+    font-size: 2.5em; /* Ukuran diperbesar sedikit */
+    text-align: center;
+    color: #0B1B32;
+    margin-bottom: 30px;
+}
+
+h2 {
+    font-family: "Lora", serif;
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+label, #filter-status {
+    font-family: "Lora", serif;
+    cursor: default;
+}
+
+/* --- FORM STYLING --- */
+
+#todo-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#todo-input, #date-input, #time-input { 
+    font-family: "Lora", serif;
+    padding: 12px;
+    border: 1px solid #26415E; /* Border solid */
+    border-radius: 6px;
+    flex-grow: 1;
+}
+
+#todo-form button {
+    font-family: "Lora", serif;
+    padding: 12px 20px;
+    background-color: #26415E;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#todo-form button:hover {
+    background-color: #c48cb3;
+}
+
+/* Validasi Error Styling */
+.error-msg {
+    color: white;
+    background-color: #e74c3c;
+    padding: 8px;
+    border-radius: 4px;
+    margin-top: -5px;
+    margin-bottom: 10px;
+    width: 100%;
+    text-align: center;
+}
+
+/* --- TO-DO LIST STYLING (FIXED LAYOUT) --- */
+
+#todo-list {
+    list-style: none;
+    padding: 0;
+}
+
+/* Container utama setiap tugas: Menggunakan Flexbox untuk Kiri-Tengah-Kanan */
+.todo-item {
+    font-family: "Lora", serif;
+    display: flex;
+    justify-content: space-between; /* Memisahkan konten */
+    align-items: center;
+    padding: 12px 15px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    background-color: #fff; /* Jadikan item putih agar kontras */
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    cursor: pointer;
+}
+
+/* Kontainer yang membungkus Teks Tugas dan Tanggal/Waktu */
+.task-content-wrapper {
+    display: flex;
+    flex-direction: column; /* Tugas di atas, Tanggal di bawah */
+    flex-basis: 75%; /* Beri ruang yang cukup untuk konten utama */
+    text-align: left; /* Teks harus tetap di kiri di dalam blok ini */
+}
+
+.task-text {
+    font-weight: bold;
+    font-size: 1.1em;
+    text-align: left; /* Teks Aktivitas (KIRI) */
+}
+
+/* Tanggal dan Waktu (TANGGAL/WAKTU) */
+.task-datetime { 
+    font-size: 0.85em;
+    color: #7f8c8d;
+    margin-top: 3px;
+    /* Agar terlihat di tengah-tengah item */
+    text-align: left; 
+}
+
+/* Tombol Delete (KANAN) */
+.delete-btn {
+    background: none;
+    border: 1px solid #e74c3c; /* Border merah agar terlihat rapi */
+    border-radius: 4px;
+    color: #e74c3c;
+    cursor: pointer;
+    font-size: 1em;
+    padding: 5px 8px;
+    flex-shrink: 0; /* Pastikan tombol tidak mengecil */
+    margin-left: 15px;
+}
+
+
+/* --- STATUS STYLING --- */
+
+.completed {
+    background-color: #e8f5e9;
+}
+
+.completed .task-text {
+    text-decoration: line-through;
+    color: #888; /* Menggunakan warna abu-abu untuk item selesai */
+}
+
+/* --- FILTER STYLING --- */
+#filter-controls-section {
+    margin-bottom: 25px;
+}
